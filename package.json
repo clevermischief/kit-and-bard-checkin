@@ -1,0 +1,22 @@
+{
+  "name": "kit-and-bard-checkin",
+  "version": "0.1.0",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test test/*.test.mjs",
+    "deploy": "cf deploy",
+    "dev": "cf dev",
+    "build": "cf build",
+    "cf-typegen": "cf workers types"
+  },
+  "devDependencies": {
+    "cf": "^1.4.0",
+    "typescript": "^7.1.2",
+    "wrangler": "^4.177.0"
+  }
+}
